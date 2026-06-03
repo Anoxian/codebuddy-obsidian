@@ -1,0 +1,10 @@
+{
+  "id": "codebuddy-obsidian",
+  "name": "CodeBuddy",
+  "version": "0.1.1",
+  "minAppVersion": "1.7.2",
+  "description": "Open and manage the CodeBuddy CLI Web UI inside an Obsidian sidebar.",
+  "author": "CodeBuddy Obsidian",
+  "authorUrl": "https://www.codebuddy.cn/cli/",
+  "isDesktopOnly": true
+}

@@ -1,0 +1,15 @@
+.DS_Store
+
+# Obsidian plugin runtime settings. This can contain local paths or API keys.
+data.json
+
+# Local development clutter.
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Temporary files.
+*.tmp
+*.log
